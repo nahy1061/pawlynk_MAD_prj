@@ -16,6 +16,10 @@
         <item name="colorOutline">@color/border</item>
         <item name="colorError">@color/error</item>
         <item name="android:windowBackground">@color/background</item>
+        <!-- Android 12+ system splash: show our splash logo on our background
+             so it flows seamlessly into MainActivity's splash screen -->
+        <item name="android:windowSplashScreenBackground">@color/background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/vertical_logo_with_text</item>
     </style>
 
     <style name="Theme.Pawlynk" parent="Base.Theme.Pawlynk" />
