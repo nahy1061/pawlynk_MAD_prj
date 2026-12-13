@@ -9,8 +9,8 @@
 
     <ImageView
         android:id="@+id/img_logo"
-        android:layout_width="398dp"
-        android:layout_height="382dp"
+        android:layout_width="361dp"
+        android:layout_height="334dp"
         android:src="@drawable/vertical_logo_with_text"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
