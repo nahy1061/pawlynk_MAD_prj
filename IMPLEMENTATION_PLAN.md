@@ -9,20 +9,22 @@ For every task I do, I will:
 5. **Ask before committing** — I will not commit anything unless you explicitly say yes.
 
 ## Current status
-Phase 0 (foundations) is complete:
-- `.gitignore` corrected (root: added `*.apk`, `*.ap_`, `*.aab`, `pawlynk_documentation/`; `app/.gitignore` cleaned).
-- Package directories created: `activities`, `adapters`, `models`, `data` under `app/src/main/java/com/example/pawlynk/`.
-- `strings.xml`: added `hello_world`; `activity_main.xml` now uses `@string/hello_world`.
-- Theme colors: added `background` color (light: `#FFFFFFFF`, night: `#FF121212`) via `values/colors.xml` and new `values-night/colors.xml`.
+Phase 0 (foundations) is complete and committed:
+- `.gitignore` corrected (root: added `*.apk`, `*.ap_`, `*.aab`, `pawlynk_documentation/`, `docs/`, `AGENTS.md`; `app/.gitignore` cleaned).
+- Package directories created: `activities`, `adapters`, `models`, `data`, `fragments`.
+- Theme colors: Purple Bliss palette (light + night) in `colors.xml`; Material3 color roles in `themes.xml`.
 - `viewpager2` added to version catalog and `app/build.gradle.kts`.
+
+## Phase 1 (Assignment 2 screens) — complete, pending commit
+- Splash (logo) auto-advances to Login after 3s (explicit Intent).
+- Login (email, password; simulated auth), Register (name, email, password, confirm), Forgot Password → Set New Password — all with validation (pwd ≥ 8, letter+number, match, email format).
+- **Design (user-approved):** logo above auth headings, Material floating-label inputs, "Forgot password?" / "Sign up" as text links.
+- **Home:** BottomNavigationView (Home / Report / Feed / Profile) + fragment tabs; Profile tab = user info, GridLayout stats (Rescues/Points/Level), Logout.
+- All screen-to-screen navigation via explicit Intents; tab switches via Fragments.
 - Build verified (`:app:assembleDebug` succeeded).
 
-## Next: Phase 1 (Assignment 2 screens)
-- Logo/name screen → Login.
-- Login (email/username, password), Register (name, email, password, confirm), Forgot Password (email → simulated recovery → Set New Password).
-- Home with module cards (grid), user info + Logout.
-- All navigation via explicit Intents.
-
-## Open questions
-- Your theme (colors, style) — not yet specified.
-- Logo files — not yet provided.
+## Next: Phase 2 (Assignment 3 components)
+- Adapters + internal (in-memory) data source.
+- Options menu, context menu, popup menu.
+- TabLayout + ViewPager2 (tabs), NavigationView (drawer).
+- Keep all Phase 2 features from A2 working.

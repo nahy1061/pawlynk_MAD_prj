@@ -17,3 +17,5 @@ local.properties
 *.ap_
 *.aab
 pawlynk_documentation/
+docs/
+AGENTS.md
