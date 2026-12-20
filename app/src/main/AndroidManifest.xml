@@ -25,6 +25,7 @@
         <activity android:name=".activities.ForgotPasswordActivity" android:exported="false" />
         <activity android:name=".activities.NewPasswordActivity" android:exported="false" />
         <activity android:name=".activities.HomeActivity" android:exported="false" />
+        <activity android:name=".activities.RoleSelectionActivity" android:exported="false" />
     </application>
 
 </manifest>

@@ -16,6 +16,7 @@
     <string name="email">Email</string>
     <string name="password">Password</string>
     <string name="name">Name</string>
+    <string name="city">City</string>
     <string name="confirm_password">Confirm Password</string>
     <string name="forgot_password_link">Forgot password?</string>
     <string name="no_account_sign_up">Don\'t have an account? Sign up</string>
@@ -29,7 +30,15 @@
     <string name="password_needs_letter">Password must contain at least one letter.</string>
     <string name="password_needs_number">Password must contain at least one number.</string>
     <string name="passwords_mismatch">Passwords do not match.</string>
-    <string name="registration_success">Registration successful. Please log in.</string>
+    <string name="registration_complete">Registration complete! Welcome to Pawlynk.</string>
+    <string name="role_selection_title">Choose your role</string>
+    <string name="role_selection_subtitle">Rescuers can report cases too, and additionally claim and perform rescues.</string>
+    <string name="role_reporter">Reporter</string>
+    <string name="role_reporter_desc">Report stray animals in need and keep track of your reports.</string>
+    <string name="role_rescuer">Rescuer</string>
+    <string name="role_rescuer_desc">Claim cases and perform rescues. Rescuers must be 18 or older.</string>
+    <string name="age_confirm">I confirm that I am 18 or older</string>
+    <string name="age_checkbox_required">Please confirm you are 18 or older to register as a Rescuer.</string>
     <string name="password_updated">Password updated successfully. Please log in.</string>
     <string name="coming_soon">Coming soon</string>
 

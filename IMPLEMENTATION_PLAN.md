@@ -23,8 +23,13 @@ Phase 0 (foundations) is complete and committed:
 - All screen-to-screen navigation via explicit Intents; tab switches via Fragments.
 - Build verified (`:app:assembleDebug` succeeded).
 
-## Next: Phase 2 (Assignment 3 components)
-- Adapters + internal (in-memory) data source.
-- Options menu, context menu, popup menu.
-- TabLayout + ViewPager2 (tabs), NavigationView (drawer).
-- Keep all Phase 2 features from A2 working.
+## Phase 2a (registration with role) — complete, pending commit
+- Sign up → **role selection first** (Reporter | Rescuer) → **one** registration screen (name, email, password, confirm, city); rescuers must tick a required **"I am 18 or older" checkbox** — registration blocked without it.
+- Rescuer keeps all Reporter functionality (single dashboard); reporters cannot see the case feed — only their own reported cases.
+- Shared in-memory store (role-filtered views). App 2 (Service Providers) deferred.
+- **Bugs fixed during 2a:** wrong `MaterialCheckBox` package in XML (crash → bounced to Login) + `CheckBox` cast mismatch — full write-up in `docs/DEV_LOG.md` (B4).
+- Build verified (`:app:assembleDebug` succeeded) + tested on device.
+
+## Next: Phase 2b (Reporter screens) then 2c (Rescuer screens)
+- Reporter: report form (species, condition tags, urgency, description), own cases list with status badges.
+- Rescuer: feed of open unassigned cases, claim, template selection, case dashboard (chain + timeline), My Cases (one tab: Reports + Rescue History).
