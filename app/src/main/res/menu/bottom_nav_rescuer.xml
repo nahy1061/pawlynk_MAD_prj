@@ -5,15 +5,11 @@
         android:icon="@drawable/ic_home"
         android:title="@string/nav_home" />
     <item
-        android:id="@+id/nav_report"
-        android:icon="@drawable/ic_add"
-        android:title="@string/nav_report" />
-    <item
         android:id="@+id/nav_feed"
         android:icon="@drawable/ic_feed"
         android:title="@string/nav_feed" />
     <item
-        android:id="@+id/nav_profile"
-        android:icon="@drawable/ic_person"
-        android:title="@string/nav_profile" />
+        android:id="@+id/nav_my_cases"
+        android:icon="@drawable/ic_paw"
+        android:title="@string/module_my_cases" />
 </menu>

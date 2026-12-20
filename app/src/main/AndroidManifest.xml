@@ -26,6 +26,12 @@
         <activity android:name=".activities.NewPasswordActivity" android:exported="false" />
         <activity android:name=".activities.HomeActivity" android:exported="false" />
         <activity android:name=".activities.RoleSelectionActivity" android:exported="false" />
+        <activity android:name=".activities.ReportFormActivity" android:exported="false" />
+        <activity android:name=".activities.SetLocationActivity" android:exported="false" />
+        <activity android:name=".activities.RescuerLevelsActivity" android:exported="false" />
+        <activity android:name=".activities.VerifyIdActivity" android:exported="false" />
+        <activity android:name=".activities.Under18Activity" android:exported="false" />
+        <activity android:name=".activities.VerifyEmailActivity" android:exported="false" />
     </application>
 
 </manifest>

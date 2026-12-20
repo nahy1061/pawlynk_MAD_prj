@@ -15,4 +15,9 @@
     <color name="warning">#D58A27</color>
     <color name="error">#C44752</color>
     <color name="info">#3978A8</color>
+    <!-- Soft badge backgrounds (derived tints of the tokens above) -->
+    <color name="success_soft">#E5F1EB</color>
+    <color name="warning_soft">#FAF2E5</color>
+    <color name="error_soft">#F8E8EC</color>
+    <color name="info_soft">#E7ECF5</color>
 </resources>

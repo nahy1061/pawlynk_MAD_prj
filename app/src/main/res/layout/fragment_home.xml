@@ -40,4 +40,19 @@
         android:gravity="center"
         android:layout_marginTop="16dp" />
 
+    <Button
+        android:id="@+id/btn_home_report"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/report_stray_cta" />
+
+    <TextView
+        android:id="@+id/tv_home_stats"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/primary_mid"
+        android:textSize="13sp" />
+
 </LinearLayout>

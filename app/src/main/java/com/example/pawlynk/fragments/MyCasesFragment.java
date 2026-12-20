@@ -11,12 +11,12 @@ import androidx.fragment.app.Fragment;
 
 import com.example.pawlynk.R;
 
-public class ReportFragment extends Fragment {
+public class MyCasesFragment extends Fragment {
 
     @Nullable
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_report, container, false);
+        return inflater.inflate(R.layout.fragment_my_cases, container, false);
     }
 }

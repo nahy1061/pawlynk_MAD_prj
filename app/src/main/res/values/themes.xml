@@ -1,6 +1,8 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Pawlynk" parent="Theme.Material3.DayNight.NoActionBar">
+    <!-- Single (light) mode for now: the app ignores the system dark-mode
+         setting so the UI stays consistent everywhere (user decision
+         2026-12-20). Dark mode can be added later as a real feature. -->
+    <style name="Base.Theme.Pawlynk" parent="Theme.Material3.Light.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorOnPrimary">@color/surface</item>
         <item name="colorPrimaryContainer">@color/primary_soft</item>

@@ -2,33 +2,33 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
     android:gravity="center"
+    android:orientation="vertical"
     android:padding="24dp">
 
     <ImageView
         android:layout_width="64dp"
         android:layout_height="64dp"
-        android:src="@drawable/ic_add"
-        android:contentDescription="@string/module_report"
+        android:src="@drawable/ic_paw"
+        android:contentDescription="@string/module_my_cases"
         android:tint="@color/primary_light" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/module_report"
-        android:textSize="18sp"
-        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:text="@string/module_my_cases"
         android:textColor="@color/text_primary"
-        android:layout_marginTop="16dp" />
+        android:textSize="18sp"
+        android:textStyle="bold" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/report_empty"
-        android:textSize="14sp"
-        android:textColor="@color/text_secondary"
+        android:layout_marginTop="8dp"
         android:gravity="center"
-        android:layout_marginTop="8dp" />
+        android:text="@string/my_cases_empty"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
 
 </LinearLayout>
