@@ -13,7 +13,7 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 import com.example.pawlynk.R;
-import com.example.pawlynk.activities.ReportFormActivity;
+import com.example.pawlynk.activities.ReportStep1Activity;
 import com.example.pawlynk.data.InMemoryCaseStore;
 
 public class HomeFragment extends Fragment {
@@ -40,7 +40,7 @@ public class HomeFragment extends Fragment {
         tvStats.setText(getString(R.string.home_stats_format, reported, rescued));
 
         btnReport.setOnClickListener(v -> {
-            Intent intent = new Intent(requireActivity(), ReportFormActivity.class);
+            Intent intent = new Intent(requireActivity(), ReportStep1Activity.class);
             intent.putExtra("email", email);
             intent.putExtra("role", role);
             startActivity(intent);

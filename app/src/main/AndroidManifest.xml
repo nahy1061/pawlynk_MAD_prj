@@ -26,7 +26,12 @@
         <activity android:name=".activities.NewPasswordActivity" android:exported="false" />
         <activity android:name=".activities.HomeActivity" android:exported="false" />
         <activity android:name=".activities.RoleSelectionActivity" android:exported="false" />
-        <activity android:name=".activities.ReportFormActivity" android:exported="false" />
+        <activity android:name=".activities.ReportStep1Activity" android:exported="false" />
+        <activity android:name=".activities.ReportStep2Activity" android:exported="false" />
+        <activity android:name=".activities.ReportStep3Activity" android:exported="false" />
+        <activity android:name=".activities.ReportStep4Activity" android:exported="false" />
+        <activity android:name=".activities.PossibleDuplicateActivity" android:exported="false" />
+        <activity android:name=".activities.ReportConfirmationActivity" android:exported="false" />
         <activity android:name=".activities.SetLocationActivity" android:exported="false" />
         <activity android:name=".activities.RescuerLevelsActivity" android:exported="false" />
         <activity android:name=".activities.VerifyIdActivity" android:exported="false" />

@@ -64,11 +64,12 @@ public class CaseAdapter extends BaseAdapter {
         tvMeta.setText(context.getString(R.string.case_id_format, c.getCaseId())
                 + "  ·  " + context.getString(R.string.urgency_format, c.getUrgency()));
 
-        bindStatusBadge(tvStatus, c.getStatus());
+        bindStatusBadge(context, tvStatus, c.getStatus());
         return view;
     }
 
-    private void bindStatusBadge(TextView badge, String status) {
+    /** Shared with PossibleDuplicateActivity so badges look identical. */
+    public static void bindStatusBadge(Context context, TextView badge, String status) {
         int label;
         int bg;
         int fg;

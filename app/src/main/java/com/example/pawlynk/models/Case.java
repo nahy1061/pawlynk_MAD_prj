@@ -17,11 +17,14 @@ public class Case {
     private final List<String> conditionTags;
     private final String urgency;
     private final String description;
+    private final String location;
+    private final int photoCount;
     private String status;
     private final long createdAt;
 
     public Case(String caseId, String reporterEmail, String species, String speciesOther,
-                List<String> conditionTags, String urgency, String description, long createdAt) {
+                List<String> conditionTags, String urgency, String description,
+                String location, int photoCount, long createdAt) {
         this.caseId = caseId;
         this.reporterEmail = reporterEmail;
         this.species = species;
@@ -29,6 +32,8 @@ public class Case {
         this.conditionTags = conditionTags;
         this.urgency = urgency;
         this.description = description;
+        this.location = location;
+        this.photoCount = photoCount;
         this.status = STATUS_PENDING;
         this.createdAt = createdAt;
     }
@@ -59,6 +64,14 @@ public class Case {
 
     public String getDescription() {
         return description;
+    }
+
+    public String getLocation() {
+        return location;
+    }
+
+    public int getPhotoCount() {
+        return photoCount;
     }
 
     public String getStatus() {

@@ -194,4 +194,48 @@
     <!-- Drawer / top menu -->
     <string name="drawer_profile">Profile</string>
     <string name="drawer_settings">Settings</string>
+
+    <!-- Reporter: report wizard (D18) -->
+    <string name="report_a_stray">Report a stray</string>
+    <string name="step_format">Step %1$d of 4</string>
+    <string name="add_photos_heading">Add photos</string>
+    <string name="add_photos_body">Clear photos help rescuers see how the animal is doing. Add 1 to 5.</string>
+    <string name="photo_label_format">Photo %1$d</string>
+    <string name="add_photo">Add photo</string>
+    <string name="photos_count_format">%1$d of 5 photos added</string>
+    <string name="photos_required">Add at least one photo.</string>
+    <string name="species_which_hint">Which animal is it?</string>
+    <string name="condition_heading">What\'s their condition?</string>
+    <string name="condition_body">Select all that apply.</string>
+    <string name="urgency_heading">How urgent is it?</string>
+    <string name="urgency_low_sub">Can wait</string>
+    <string name="urgency_medium_sub">Needs help soon</string>
+    <string name="urgency_high_sub">Needs help today</string>
+    <string name="urgency_critical_sub">Life at risk</string>
+    <string name="location_heading">Where is the animal?</string>
+    <string name="location_body">Drag the map to place the pin on the exact spot.</string>
+    <string name="search_address">Search an address</string>
+    <string name="pinned_location">Pinned location</string>
+    <string name="location_not_set">Not set yet</string>
+    <string name="location_required">Set a location for the report.</string>
+    <string name="describe_heading">Describe the situation</string>
+    <string name="describe_body">Tell rescuers what they should know before they arrive.</string>
+    <string name="review_label">Review</string>
+    <string name="review_photos_format">%1$d added</string>
+    <string name="species_label_photos">Photos</string>
+    <string name="condition_label_short">Condition</string>
+    <string name="duplicate_heading">Is it the same animal?</string>
+    <string name="duplicate_body">A case was reported within 200 meters of this spot in the last 6 hours.</string>
+    <string name="distance_format">About %1$d m away</string>
+    <string name="view_existing_case">View existing case</string>
+    <string name="different_animal">It is a different animal</string>
+    <string name="time_just_now">Just now</string>
+    <string name="time_minutes_format">%1$d min ago</string>
+    <string name="time_hour_format">1 hour ago</string>
+    <string name="time_hours_format">%1$d hours ago</string>
+    <string name="time_today">Today</string>
+    <string name="report_submitted_heading">Report submitted</string>
+    <string name="report_submitted_body">Rescuers near you can now see your case. We\'ll notify you as soon as someone claims it.</string>
+    <string name="view_my_report">View my report</string>
+    <string name="back_to_home">Back to home</string>
 </resources>
