@@ -12,13 +12,13 @@ public class Case {
 
     private final String caseId;
     private final String reporterEmail;
-    private final String species;
-    private final String speciesOther;
+    private String species;
+    private String speciesOther;
     private final List<String> conditionTags;
-    private final String urgency;
-    private final String description;
-    private final String location;
-    private final int photoCount;
+    private String urgency;
+    private String description;
+    private String location;
+    private int photoCount;
     private String status;
     private final long createdAt;
 
@@ -84,5 +84,36 @@ public class Case {
 
     public long getCreatedAt() {
         return createdAt;
+    }
+
+    // --- Editable fields (report edit screen, D19) ---
+
+    public void setSpecies(String species) {
+        this.species = species;
+    }
+
+    public void setSpeciesOther(String speciesOther) {
+        this.speciesOther = speciesOther;
+    }
+
+    public void setConditionTags(List<String> conditionTags) {
+        this.conditionTags.clear();
+        this.conditionTags.addAll(conditionTags);
+    }
+
+    public void setUrgency(String urgency) {
+        this.urgency = urgency;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public void setLocation(String location) {
+        this.location = location;
+    }
+
+    public void setPhotoCount(int photoCount) {
+        this.photoCount = photoCount;
     }
 }

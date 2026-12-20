@@ -14,6 +14,7 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 import com.example.pawlynk.R;
+import com.example.pawlynk.activities.CaseDetailsActivity;
 import com.example.pawlynk.activities.ReportStep1Activity;
 import com.example.pawlynk.adapters.CaseAdapter;
 import com.example.pawlynk.data.InMemoryCaseStore;
@@ -47,6 +48,12 @@ public class ReportsFragment extends Fragment {
         emptyState = view.findViewById(R.id.empty_state);
         adapter = new CaseAdapter(requireContext(), cases);
         listView.setAdapter(adapter);
+        listView.setOnItemClickListener((parent, v, position, id) -> {
+            Case clicked = cases.get(position);
+            Intent intent = new Intent(requireActivity(), CaseDetailsActivity.class);
+            intent.putExtra("case_id", clicked.getCaseId());
+            startActivity(intent);
+        });
 
         Button btnReport = view.findViewById(R.id.btn_report_a_stray);
         btnReport.setOnClickListener(v -> openReportForm());

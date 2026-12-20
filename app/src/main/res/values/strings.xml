@@ -238,4 +238,32 @@
     <string name="report_submitted_body">Rescuers near you can now see your case. We\'ll notify you as soon as someone claims it.</string>
     <string name="view_my_report">View my report</string>
     <string name="back_to_home">Back to home</string>
+
+    <!-- Reporter: case lifecycle (chunk 2, D19) -->
+    <string name="case_details_title">Case details</string>
+    <string name="edit_report_title">Edit report</string>
+    <string name="edit_report">Edit report</string>
+    <string name="cancel_report">Cancel report</string>
+    <string name="keep_report">Keep report</string>
+    <string name="save_changes">Save changes</string>
+    <string name="changes_saved">Changes saved.</string>
+    <string name="pending_helper">Waiting for a rescuer. You can edit or cancel until someone claims this case.</string>
+    <string name="rescuer_initial">H</string>
+    <string name="rescuer_name">Hira K.</string>
+    <string name="rescuer_verified">Verified Rescuer</string>
+    <string name="message">Message</string>
+    <string name="chat_coming_soon">Chat arrives in the next chunk.</string>
+    <string name="progress_label">Progress</string>
+    <string name="timeline_reported">Reported</string>
+    <string name="timeline_claimed">Claimed by a rescuer</string>
+    <string name="timeline_in_progress">Rescue in progress</string>
+    <string name="timeline_in_progress_sub">Heading to the animal</string>
+    <string name="timeline_rescued">Rescued</string>
+    <string name="cancel_dialog_title">Cancel this report?</string>
+    <string name="cancel_dialog_body">It will be removed from the feed and rescuers will no longer see it. This cannot be undone.</string>
+    <string name="report_cancelled">Report cancelled.</string>
+    <string name="change_location">Change</string>
+    <string name="case_not_found">This case is no longer available.</string>
+    <string name="location_change_hint">Enter the location</string>
+    <string name="ok">OK</string>
 </resources>

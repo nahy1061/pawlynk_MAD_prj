@@ -46,13 +46,8 @@ public class PossibleDuplicateActivity extends AppCompatActivity {
         }
 
         findViewById(R.id.btn_view_existing).setOnClickListener(v -> {
-            // Interim: opens the Reports list; the case-detail screen (18)
-            // arrives with chunk 2 of the reporter screens.
-            Intent intent = new Intent(this, HomeActivity.class);
-            intent.putExtra("email", draft.getEmail());
-            intent.putExtra("role", draft.getRole());
-            intent.putExtra("openTab", "reports");
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+            Intent intent = new Intent(this, CaseDetailsActivity.class);
+            intent.putExtra("case_id", duplicate != null ? duplicate.getCaseId() : dupCaseId);
             startActivity(intent);
         });
 

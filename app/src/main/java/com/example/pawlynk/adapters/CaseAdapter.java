@@ -2,7 +2,6 @@ package com.example.pawlynk.adapters;
 
 import android.content.Context;
 import android.graphics.drawable.GradientDrawable;
-import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -51,21 +50,50 @@ public class CaseAdapter extends BaseAdapter {
         Case c = cases.get(position);
 
         TextView tvTitle = view.findViewById(R.id.tv_case_title);
-        TextView tvTags = view.findViewById(R.id.tv_case_tags);
-        TextView tvMeta = view.findViewById(R.id.tv_case_meta);
         TextView tvStatus = view.findViewById(R.id.tv_case_status);
+        TextView tvDate = view.findViewById(R.id.tv_case_date);
 
-        String title = c.getSpecies();
-        if ("Other".equals(c.getSpecies()) && !TextUtils.isEmpty(c.getSpeciesOther())) {
-            title = c.getSpeciesOther();
-        }
-        tvTitle.setText(title);
-        tvTags.setText(TextUtils.join(", ", c.getConditionTags()));
-        tvMeta.setText(context.getString(R.string.case_id_format, c.getCaseId())
-                + "  ·  " + context.getString(R.string.urgency_format, c.getUrgency()));
-
+        tvTitle.setText(buildTitle(c));
+        tvDate.setText(formatDate(context, c.getCreatedAt()));
         bindStatusBadge(context, tvStatus, c.getStatus());
         return view;
+    }
+
+    /** Mockup-17 title: "Injured Dog - F-7, Islamabad". */
+    public static String buildTitle(Case c) {
+        StringBuilder title = new StringBuilder();
+        if (!c.getConditionTags().isEmpty()) {
+            title.append(c.getConditionTags().get(0)).append(' ');
+        }
+        String species = c.getSpecies();
+        if ("Other".equals(species) && c.getSpeciesOther() != null
+                && !c.getSpeciesOther().isEmpty()) {
+            species = c.getSpeciesOther();
+        }
+        title.append(species);
+        if (c.getLocation() != null && !c.getLocation().isEmpty()) {
+            title.append(" - ").append(c.getLocation());
+        }
+        return title.toString();
+    }
+
+    /** "Today" / "12 Dec" / "28 Nov 2025" depending on age. */
+    public static String formatDate(Context context, long timestamp) {
+        java.util.Calendar then = java.util.Calendar.getInstance();
+        java.util.Calendar today = java.util.Calendar.getInstance();
+        then.setTimeInMillis(timestamp);
+        if (then.get(java.util.Calendar.YEAR) == today.get(java.util.Calendar.YEAR)
+                && then.get(java.util.Calendar.DAY_OF_YEAR)
+                == today.get(java.util.Calendar.DAY_OF_YEAR)) {
+            return context.getString(R.string.time_today);
+        }
+        java.text.SimpleDateFormat format;
+        if (then.get(java.util.Calendar.YEAR) == today.get(java.util.Calendar.YEAR)) {
+            format = new java.text.SimpleDateFormat("d MMM", java.util.Locale.getDefault());
+        } else {
+            format = new java.text.SimpleDateFormat("d MMM yyyy", java.util.Locale.getDefault());
+        }
+        return format.format(then.getTime());
     }
 
     /** Shared with PossibleDuplicateActivity so badges look identical. */
