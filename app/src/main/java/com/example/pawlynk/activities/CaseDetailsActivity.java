@@ -46,6 +46,7 @@ public class CaseDetailsActivity extends AppCompatActivity {
     private LinearLayout timelineGroup;
     private Button btnEdit;
     private Button btnCancel;
+    private Button btnDemo;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -55,8 +56,11 @@ public class CaseDetailsActivity extends AppCompatActivity {
         caseId = getIntent().getStringExtra("case_id");
 
         findViewById(R.id.img_back).setOnClickListener(v -> finish());
-        findViewById(R.id.btn_message).setOnClickListener(v ->
-                Toast.makeText(this, R.string.chat_coming_soon, Toast.LENGTH_SHORT).show());
+        findViewById(R.id.btn_message).setOnClickListener(v -> {
+            Intent intent = new Intent(this, ChatActivity.class);
+            intent.putExtra("case_id", caseId);
+            startActivity(intent);
+        });
 
         tvTitle = findViewById(R.id.tv_case_title);
         tvStatus = findViewById(R.id.tv_case_status);
@@ -77,6 +81,18 @@ public class CaseDetailsActivity extends AppCompatActivity {
             startActivity(intent);
         });
         btnCancel.setOnClickListener(v -> showCancelDialog());
+
+        btnDemo = findViewById(R.id.btn_demo_advance);
+        btnDemo.setOnClickListener(v -> {
+            // D20 temporary: Pending -> Active -> Completed (removed with rescuer flow).
+            if (Case.STATUS_PENDING.equals(caseItem.getStatus())) {
+                caseItem.setStatus(Case.STATUS_ACTIVE);
+            } else if (Case.STATUS_ACTIVE.equals(caseItem.getStatus())) {
+                caseItem.setStatus(Case.STATUS_COMPLETED);
+            }
+            Toast.makeText(this, R.string.demo_status_updated, Toast.LENGTH_SHORT).show();
+            bind();
+        });
     }
 
     @Override
@@ -113,6 +129,16 @@ public class CaseDetailsActivity extends AppCompatActivity {
 
         if (isActive || isCompleted) {
             bindTimeline(isCompleted);
+        }
+
+        if (isPending) {
+            btnDemo.setVisibility(View.VISIBLE);
+            btnDemo.setText(R.string.demo_advance_claim);
+        } else if (isActive) {
+            btnDemo.setVisibility(View.VISIBLE);
+            btnDemo.setText(R.string.demo_advance_complete);
+        } else {
+            btnDemo.setVisibility(View.GONE);
         }
     }
 

@@ -252,7 +252,9 @@
     <string name="rescuer_name">Hira K.</string>
     <string name="rescuer_verified">Verified Rescuer</string>
     <string name="message">Message</string>
-    <string name="chat_coming_soon">Chat arrives in the next chunk.</string>
+    <string name="demo_advance_claim">Demo: rescuer claims this case</string>
+    <string name="demo_advance_complete">Demo: rescue completed</string>
+    <string name="demo_status_updated">Status updated (demo).</string>
     <string name="progress_label">Progress</string>
     <string name="timeline_reported">Reported</string>
     <string name="timeline_claimed">Claimed by a rescuer</string>
@@ -266,4 +268,24 @@
     <string name="case_not_found">This case is no longer available.</string>
     <string name="location_change_hint">Enter the location</string>
     <string name="ok">OK</string>
+
+    <!-- Reporter: chat (chunk 3, D20) -->
+    <string name="chats_title">Chats</string>
+    <string name="chat_empty_title">Case chats will appear here</string>
+    <string name="chat_empty_body">Once a rescuer claims your case, you can message them here.</string>
+    <string name="message_hint">Write a message</string>
+    <string name="send_message">Send</string>
+    <string name="open_chats">Open chats</string>
+    <string name="pill_claimed_format">%1$s claimed your case</string>
+    <string name="pill_status_progress">Status: Rescue in progress</string>
+    <string name="pill_rescue_completed">Rescue completed</string>
+    <string name="seed_msg_in_1">Hi Sara, I am on my way to check on the injured dog. I will share an update when I arrive.</string>
+    <string name="seed_msg_out_1">Thank you! I am at the coffee shop across the street.</string>
+    <string name="seed_msg_in_2">Got it, I see the dog near the corner. I will take it to the vet now.</string>
+    <string name="seed_msg_completed">The dog is safe and being cared for. Thank you for reporting.</string>
+    <string name="rating_title_format">How was your experience with %1$s?</string>
+    <string name="write_review_hint">Write a review (optional)</string>
+    <string name="submit_rating">Submit rating</string>
+    <string name="rating_thanks">Thanks for your rating!</string>
+    <string name="chat_no_case">This case is no longer available.</string>
 </resources>

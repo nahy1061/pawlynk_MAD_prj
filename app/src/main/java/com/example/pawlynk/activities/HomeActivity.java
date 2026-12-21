@@ -86,6 +86,24 @@ public class HomeActivity extends AppCompatActivity {
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         toolbar.setNavigationOnClickListener(v -> drawerLayout.openDrawer(GravityCompat.START));
 
+        // Chat entry (mockup top bar; chunk 5 rebuilds the full bar).
+        toolbar.setOnMenuItemClickListener(item -> {
+            if (item.getItemId() == R.id.menu_chats) {
+                Intent intent = new Intent(HomeActivity.this, ChatsActivity.class);
+                intent.putExtra("email", email);
+                intent.putExtra("role", role);
+                startActivity(intent);
+                return true;
+            }
+            return false;
+        });
+        android.graphics.drawable.Drawable chatsIcon =
+                toolbar.getMenu().findItem(R.id.menu_chats).getIcon();
+        if (chatsIcon != null) {
+            chatsIcon.mutate().setTint(androidx.core.content.ContextCompat.getColor(
+                    this, R.color.primary));
+        }
+
         NavigationView navView = findViewById(R.id.nav_view);
         View header = navView.getHeaderView(0);
         TextView tvHeaderEmail = header.findViewById(R.id.tv_header_email);

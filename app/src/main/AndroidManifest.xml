@@ -34,6 +34,8 @@
         <activity android:name=".activities.ReportConfirmationActivity" android:exported="false" />
         <activity android:name=".activities.CaseDetailsActivity" android:exported="false" />
         <activity android:name=".activities.EditReportActivity" android:exported="false" />
+        <activity android:name=".activities.ChatActivity" android:exported="false" />
+        <activity android:name=".activities.ChatsActivity" android:exported="false" />
         <activity android:name=".activities.SetLocationActivity" android:exported="false" />
         <activity android:name=".activities.RescuerLevelsActivity" android:exported="false" />
         <activity android:name=".activities.VerifyIdActivity" android:exported="false" />

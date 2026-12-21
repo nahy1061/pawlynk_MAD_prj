@@ -17,6 +17,7 @@
             android:layout_height="wrap_content"
             android:background="@color/surface"
             android:elevation="4dp"
+            app:menu="@menu/toolbar_home"
             app:navigationIcon="@drawable/ic_menu"
             app:title="@string/app_name"
             app:titleTextColor="@color/text_primary" />
